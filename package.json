@@ -38,8 +38,8 @@
     }
   },
   "scripts": {
-    "build": "vite build",
-    "dev": "vite --port 9100 --open --force",
+    "build": "node init && vite build",
+    "dev": "node init && vite --port 9100 --open --force",
     "format": "prettier --write .",
     "check:code": "eslint --cache src",
     "check:style": "stylelint src/**/*.{css,less,vue}",
@@ -51,6 +51,7 @@
     "@tato30/vue-pdf": "^1.11.3",
     "@umoteam/editor": "^8.0.0",
     "@vueuse/core": "^13.5.0",
+    "default-passive-events": "^4.0.0",
     "echarts": "5",
     "plyr": "^3.7.8",
     "zod": "^4.0.5"
